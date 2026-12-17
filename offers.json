@@ -1,14 +1,5 @@
 [
   {
-    "id": "olx_Ukw75",
-    "title": "Skoda superb 1 cała na części 2.5 V6 TDI automat lakier 9102",
-    "price": "5 zł",
-    "url": "https://www.olx.pl/d/oferta/skoda-superb-1-cala-na-czesci-2-5-v6-tdi-automat-lakier-9102-CID5-IDUkw75.html?search_reason=search%7Cpromoted",
-    "location": "",
-    "portal": "OLX",
-    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0dlwouhkv3o42-PL/image;s=150x160;q=50"
-  },
-  {
     "id": "olx_11xFLA",
     "title": "Śliczna skoda Superb 1 cała na części 2.8 V6 190KM automat",
     "price": "5 zł",
@@ -25,6 +16,15 @@
     "location": "",
     "portal": "OLX",
     "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lpgdjf4tilkd3-PL/image;s=150x160;q=50"
+  },
+  {
+    "id": "olx_1b35AW",
+    "title": "Skoda superb 2.0diesel• bdb stan",
+    "price": "18 700 zł",
+    "url": "https://www.olx.pl/d/oferta/skoda-superb-2-0diesel-bdb-stan-CID5-ID1b35AW.html?search_reason=search%7Cpromoted",
+    "location": "",
+    "portal": "OLX",
+    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h50pze50lmx82-PL/image;s=150x160;q=50"
   },
   {
     "id": "olx_1dj5fe",
@@ -81,15 +81,6 @@
     "image": null
   },
   {
-    "id": "olx_6Hr8Mn",
-    "title": "Skoda Superb Skoda Superb 2.0 TDI DSG 2012 – Automat, Hak, Elektryczny bagażnik",
-    "price": "18 500 zł",
-    "url": "https://www.otomoto.pl/osobowe/oferta/skoda-superb-skoda-superb-2-0-tdi-dsg-2012-automat-hak-elektryczny-bagaznik-ID6Hr8Mn.html",
-    "location": "",
-    "portal": "OLX",
-    "image": null
-  },
-  {
     "id": "olx_6IhFNY",
     "title": "Skoda Superb *superb*2.0tdi*alu*navi*bixenon*",
     "price": "19 900 zł",
@@ -103,6 +94,15 @@
     "title": "Skoda Superb 1 na części",
     "price": "100 zł",
     "url": "https://www.olx.pl/d/oferta/skoda-superb-1-na-czesci-CID5-ID1d8sac.html?search_reason=search%7Corganic",
+    "location": "",
+    "portal": "OLX",
+    "image": null
+  },
+  {
+    "id": "olx_6Ie5tw",
+    "title": "Skoda Superb Skoda Superb 2.0 tdi 170km DSG",
+    "price": "13 500 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/skoda-superb-skoda-superb-2-0-tdi-170km-dsg-ID6Ie5tw.html",
     "location": "",
     "portal": "OLX",
     "image": null
@@ -180,46 +180,19 @@
     "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xbhli94loumo2-PL/image;s=150x160;q=50"
   },
   {
-    "id": "olx_1clXhj",
-    "title": "VW Arteon R-line części zderzak maska drzwi błotnik LC9X 2.0 tdi DFH UAX",
-    "price": "100 zł",
-    "url": "https://www.olx.pl/d/oferta/vw-arteon-r-line-czesci-zderzak-maska-drzwi-blotnik-lc9x-2-0-tdi-dfh-uax-CID5-ID1clXhj.html?search_reason=search%7Corganic",
-    "location": "",
-    "portal": "OLX",
-    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cc4duid9rc361-PL/image;s=150x160;q=50"
-  },
-  {
     "id": "olx_6IfbaS",
     "title": "Volkswagen Arteon 2.0 TSI | DSG | LED | Lekko uszkodzony | 2020 | PL",
     "price": "31 999 zł",
     "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-2-0-tsi-dsg-led-lekko-uszkodzony-2020-pl-ID6IfbaS.html",
     "location": "",
     "portal": "OLX",
-    "image": null
-  },
-  {
-    "id": "olx_1d7Cy4",
-    "title": "ładny Arteon 2,0tdi 190 km!!",
-    "price": "6 800 zł",
-    "url": "https://www.olx.pl/d/oferta/ladny-arteon-2-0tdi-190-km-CID5-ID1d7Cy4.html?search_reason=search%7Corganic",
-    "location": "",
-    "portal": "OLX",
-    "image": null
+    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qaavvdt17sfj3-PL/image;s=150x160;q=50"
   },
   {
     "id": "olx_6Im8K5",
     "title": "Volkswagen Arteon 2.0 TSI 190kM DSG R Line Full Vat23% serwis ASO Zamiana",
     "price": "49 000 zł",
     "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-2-0-tsi-190km-dsg-r-line-full-vat23-serwis-aso-zamiana-ID6Im8K5.html",
-    "location": "",
-    "portal": "OLX",
-    "image": null
-  },
-  {
-    "id": "olx_6I4Ff0",
-    "title": "Volkswagen Arteon",
-    "price": "49 900 zł",
-    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-ID6I4Ff0.html",
     "location": "",
     "portal": "OLX",
     "image": null
@@ -234,10 +207,37 @@
     "image": null
   },
   {
+    "id": "olx_6I4Ff0",
+    "title": "Volkswagen Arteon",
+    "price": "49 900 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-ID6I4Ff0.html",
+    "location": "",
+    "portal": "OLX",
+    "image": null
+  },
+  {
     "id": "olx_6IiStx",
     "title": "Volkswagen Arteon R-LINE do poprawek lakierniczych",
     "price": "53 900 zł",
     "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-r-line-do-poprawek-lakierniczych-ID6IiStx.html",
+    "location": "",
+    "portal": "OLX",
+    "image": null
+  },
+  {
+    "id": "olx_6ImnPu",
+    "title": "Volkswagen Arteon VW Arteon 1.5 TSI 150 KM DSG Elegance | Salon PL | 2. właściciel | Duż",
+    "price": "60 000 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-vw-arteon-1-5-tsi-150-km-dsg-elegance-salon-pl-2-wlasciciel-duz-ID6ImnPu.html",
+    "location": "",
+    "portal": "OLX",
+    "image": null
+  },
+  {
+    "id": "olx_1dzIUK",
+    "title": "Volkswagen Arteon możliwość zamiany",
+    "price": "55 900 zł",
+    "url": "https://www.olx.pl/d/oferta/volkswagen-arteon-mozliwosc-zamiany-CID5-ID1dzIUK.html?search_reason=search%7Corganic",
     "location": "",
     "portal": "OLX",
     "image": null
