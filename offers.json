@@ -180,28 +180,28 @@
     "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xfd0avvl9cxj3-PL/image;s=150x160;q=50"
   },
   {
+    "id": "olx_6I4Ff0",
+    "title": "Volkswagen Arteon",
+    "price": "49 900 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-ID6I4Ff0.html",
+    "location": "",
+    "portal": "OLX",
+    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/a4e9tiqubfi5-PL/image;s=150x160;q=50"
+  },
+  {
     "id": "olx_6Ill3J",
     "title": "Volkswagen Arteon Volkswagen Arteon Elegance 2.0 TSI DSG 190 KM | 2017 |",
     "price": "54 500 zł",
     "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-volkswagen-arteon-elegance-2-0-tsi-dsg-190-km-2017-ID6Ill3J.html",
     "location": "",
     "portal": "OLX",
-    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4mk80rwpqnua-PL/image;s=150x160;q=50"
+    "image": null
   },
   {
     "id": "olx_6Im8K5",
     "title": "Volkswagen Arteon 2.0 TSI 190kM DSG R Line Full Vat23% serwis ASO Zamiana",
     "price": "49 000 zł",
     "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-2-0-tsi-190km-dsg-r-line-full-vat23-serwis-aso-zamiana-ID6Im8K5.html",
-    "location": "",
-    "portal": "OLX",
-    "image": null
-  },
-  {
-    "id": "olx_6ImJcz",
-    "title": "Volkswagen Arteon Volkswagen Arteon 2.0 TDI DSG 2019",
-    "price": "59 900 zł",
-    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-volkswagen-arteon-2-0-tdi-dsg-2019-ID6ImJcz.html",
     "location": "",
     "portal": "OLX",
     "image": null
@@ -225,10 +225,10 @@
     "image": null
   },
   {
-    "id": "olx_1dzIUK",
-    "title": "Volkswagen Arteon możliwość zamiany",
-    "price": "55 900 zł",
-    "url": "https://www.olx.pl/d/oferta/volkswagen-arteon-mozliwosc-zamiany-CID5-ID1dzIUK.html?search_reason=search%7Corganic",
+    "id": "olx_6ImJcz",
+    "title": "Volkswagen Arteon Volkswagen Arteon 2.0 TDI DSG 2019",
+    "price": "59 900 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-volkswagen-arteon-2-0-tdi-dsg-2019-ID6ImJcz.html",
     "location": "",
     "portal": "OLX",
     "image": null
