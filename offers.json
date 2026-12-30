@@ -18,13 +18,13 @@
     "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lpgdjf4tilkd3-PL/image;s=150x160;q=50"
   },
   {
-    "id": "olx_19Dvz0",
-    "title": "Skrzynia Automat FAD Superb 5HP-19",
-    "price": "2 500 zł",
-    "url": "https://www.olx.pl/d/oferta/skrzynia-automat-fad-superb-5hp-19-CID5-ID19Dvz0.html?search_reason=search%7Cpromoted",
+    "id": "olx_13Bcv8",
+    "title": "Gałka zmiany biegów automat Skoda Superb 1",
+    "price": "450 zł",
+    "url": "https://www.olx.pl/d/oferta/galka-zmiany-biegow-automat-skoda-superb-1-CID5-ID13Bcv8.html?search_reason=search%7Cpromoted",
     "location": "",
     "portal": "OLX",
-    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pp1d315vwc1a2-PL/image;s=150x160;q=50"
+    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/alw9wfbrm5cc3-PL/image;s=150x160;q=50"
   },
   {
     "id": "olx_1dj5fe",
@@ -90,15 +90,6 @@
     "image": null
   },
   {
-    "id": "olx_6IksyQ",
-    "title": "Skoda Superb 1.8turbo ! 150km ! Najlepszy silnik pod gaz! Bardzo ładna! wypo Zadban",
-    "price": "14 950 zł",
-    "url": "https://www.otomoto.pl/osobowe/oferta/skoda-superb-1-8turbo-150km-najlepszy-silnik-pod-gaz-bardzo-ladna-wypo-zadban-ID6IksyQ.html",
-    "location": "",
-    "portal": "OLX",
-    "image": null
-  },
-  {
     "id": "olx_6Ifjus",
     "title": "Skoda Superb Niezawodne auto , nie wymaga wkładu finansowego.",
     "price": "14 900 zł",
@@ -108,19 +99,19 @@
     "image": null
   },
   {
+    "id": "olx_6IksyQ",
+    "title": "Skoda Superb 1.8turbo ! 150km ! Najlepszy silnik pod gaz! Bardzo ładna! wypo Zadban",
+    "price": "14 950 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/skoda-superb-1-8turbo-150km-najlepszy-silnik-pod-gaz-bardzo-ladna-wypo-zadban-ID6IksyQ.html",
+    "location": "",
+    "portal": "OLX",
+    "image": null
+  },
+  {
     "id": "allegro_zwrotnica-lewa-skoda-superb-iii-2-0-tdi-",
     "title": "ZWROTNICA LEWA SKODA SUPERB III 2.0 TDI AUTOMAT 3Q0407271CD 3Q0413031CRProducent części:Skoda OEKod taryfy celnej:870880",
     "price": "950\n zł",
     "url": "https://allegro.pl/oferta/zwrotnica-lewa-skoda-superb-iii-2-0-tdi-automat-3q0407271cd-3q0413031cr-19224840701",
-    "location": "",
-    "portal": "Allegro Lokalnie",
-    "image": null
-  },
-  {
-    "id": "allegro_skrzynia-biegow-skoda-superb-iii-2-0-tdi",
-    "title": "SKRZYNIA BIEGÓW SKODA SUPERB III 2.0 TDI DSG AS AH AK AP AUTOMAT 02E301107Numer katalogowy części:02E301107 DSG AS AH AK",
-    "price": "2 500\n zł",
-    "url": "https://allegro.pl/oferta/skrzynia-biegow-skoda-superb-iii-2-0-tdi-dsg-as-ah-ak-ap-automat-02e301107-19172229435",
     "location": "",
     "portal": "Allegro Lokalnie",
     "image": null
@@ -189,19 +180,19 @@
     "image": "https://ireland.apollo.olxcdn.com:443/v1/files/akqkhf0ittf3-PL/image;s=150x160;q=50"
   },
   {
-    "id": "olx_6InmpY",
-    "title": "Volkswagen Arteon Sprzedam WV ARTEON  z 2020 roku.",
-    "price": "47 800 zł",
-    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-sprzedam-wv-arteon-z-2020-roku-ID6InmpY.html",
-    "location": "",
-    "portal": "OLX",
-    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8jqphacm5j3m3-PL/image;s=150x160;q=50"
-  },
-  {
     "id": "olx_6IbFFj",
     "title": "Volkswagen Arteon Meega Stan*Serwis*Kamera*Nawigacja*VAT 23%*Polecam*Okazja!!!",
     "price": "56 900 zł",
     "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-meega-stanserwiskameranawigacjavat-23-polecamokazja-ID6IbFFj.html",
+    "location": "",
+    "portal": "OLX",
+    "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cismw6fj7kkd-PL/image;s=150x160;q=50"
+  },
+  {
+    "id": "olx_6InmpY",
+    "title": "Volkswagen Arteon Sprzedam WV ARTEON  z 2020 roku.",
+    "price": "47 800 zł",
+    "url": "https://www.otomoto.pl/osobowe/oferta/volkswagen-arteon-sprzedam-wv-arteon-z-2020-roku-ID6InmpY.html",
     "location": "",
     "portal": "OLX",
     "image": null
